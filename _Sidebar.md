@@ -1,6 +1,6 @@
-* Colombia
+Colombia
 ***
-* Argentina
+Argentina
 ***
-* Chile
+Chile
 ***
