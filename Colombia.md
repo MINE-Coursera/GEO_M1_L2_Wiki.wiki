@@ -1,8 +1,8 @@
-1. Sistema de coordenadas
-2. Infraestructura de datos espaciales
-3. Instituciones de información espacial
-4. Datos
-        * Salud
-        * Catastro
-        * Administrativa
-        * Ambiental
+# 1. Sistema de coordenadas
+# 2. Infraestructura de datos espaciales
+# 3. Instituciones de información espacial
+# 4. Datos
+## a.Salud
+## b.Catastro
+## c.Administrativa
+## d.Ambiental
