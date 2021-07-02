@@ -2,4 +2,7 @@
 
 Para iniciar busca o crea a tu país, y diligencia las subcategorías de Sistemas de coordenadas, Infraestructuras de datos espaciales, Instituciones de información oficial y datos.
 
-A continuación encontrarás un ejemplo de como realizarlo:
+Si navegas al país de Colombia podrás encontrar la forma en que debes diligenciarlo.
+
+Conoce la información de otros países y compara con lo que has encontrado.
+
