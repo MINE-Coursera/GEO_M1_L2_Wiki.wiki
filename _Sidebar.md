@@ -1,6 +1,0 @@
-Colombia
-***
-Argentina
-***
-Chile
-***
