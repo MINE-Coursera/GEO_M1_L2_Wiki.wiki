@@ -2,7 +2,7 @@
 # 2. Infraestructura de datos espaciales
 # 3. Instituciones de información espacial
 # 4. Datos
-## a.Salud
-## b.Catastro
-## c.Administrativa
-## d.Ambiental
+## a. Salud
+## b. Catastro
+## c. Administrativa
+## d. Ambiental
